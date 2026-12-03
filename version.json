@@ -1,9 +1,9 @@
 ﻿{
-  "latestVersion": "1.6.0",
+  "latestVersion": "1.7.0",
   "isMandatory": true,
   "releaseDate": "2026-12-03",
   "downloadSize": "100.2 MB",
   "downloadUrl": "https://github.com",
-  "sha256": "8efccae89ae56dc6e34059d3367d48af991a4ba81a353e5ec214a03f2084404d",
-  "changelog": "• First live GitHub Release test (v1.6.0)\n• Verified SHA-256 package signature & auto-swapper\n• © 2026 Quanalv Corporation"
+  "sha256": "8dc35bbe65b78fcbba1a3d0712e78fed2ce828ce09138b678cbb435a00c191a0",
+  "changelog": "• Instant Light/Dark theme switching without app restart\n• Preserves active session & current tab on theme toggle\n• © 2026 Quanalv Corporation"
 }
