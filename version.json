@@ -1,9 +1,9 @@
 ﻿{
-  "latestVersion": "1.7.0",
+  "latestVersion": "1.8.0",
   "isMandatory": true,
   "releaseDate": "2026-12-03",
   "downloadSize": "100.2 MB",
   "downloadUrl": "https://github.com",
   "sha256": "8dc35bbe65b78fcbba1a3d0712e78fed2ce828ce09138b678cbb435a00c191a0",
-  "changelog": "• Instant Light/Dark theme switching without app restart\n• Preserves active session & current tab on theme toggle\n• © 2026 Quanalv Corporation"
+  "changelog": "• Added dedicated About & Diagnostics tab with current version display\n• Added interactive Check for Updates button connected to GitHub Releases API\n• © 2026 Quanalv Corporation"
 }
