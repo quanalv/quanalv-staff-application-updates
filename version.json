@@ -2,8 +2,8 @@
   "latestVersion": "1.8.0",
   "isMandatory": true,
   "releaseDate": "2026-12-03",
-  "downloadSize": "100.2 MB",
+  "downloadSize": "100.3 MB",
   "downloadUrl": "https://github.com",
-  "sha256": "8dc35bbe65b78fcbba1a3d0712e78fed2ce828ce09138b678cbb435a00c191a0",
-  "changelog": "• Added dedicated About & Diagnostics tab with current version display\n• Added interactive Check for Updates button connected to GitHub Releases API\n• © 2026 Quanalv Corporation"
+  "sha256": "294eede858b339a4ec6c69edcfc4809ec8a4699cd90272c7fb25c16c6f03841d",
+  "changelog": "• Added dedicated About & System Diagnostics tab\n• Added interactive Check for Updates button with live GitHub status\n• © 2026 Quanalv Corporation"
 }
